@@ -9,7 +9,7 @@ COPY public/ ./public/
 # The trim tests need ffmpeg and are skipped here; the rest run before the build.
 RUN npm test && npm run build
 
-FROM nginx:alpine
+FROM nginx:alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 ARG VERSION=dev
 ARG REVISION=unknown
 ARG CREATED
